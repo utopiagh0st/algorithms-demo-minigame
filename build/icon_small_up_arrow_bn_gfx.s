@@ -1,0 +1,32 @@
+
+@{{BLOCK(icon_small_up_arrow_bn_gfx)
+
+@=======================================================================
+@
+@	icon_small_up_arrow_bn_gfx, 8x8@4, 
+@	+ palette 16 entries, not compressed
+@	+ 1 tiles not compressed
+@	Total size: 32 + 32 = 64
+@
+@	Time-stamp: 2026-12-11, 09:14:51
+@	Exported by Cearn's GBA Image Transmogrifier, v0.9.2
+@	( http://www.coranac.com/projects/#grit )
+@
+@=======================================================================
+
+	.section .rodata
+	.align	2
+	.global icon_small_up_arrow_bn_gfxTiles		@ 32 unsigned chars
+	.hidden icon_small_up_arrow_bn_gfxTiles
+icon_small_up_arrow_bn_gfxTiles:
+	.word 0x00000000,0x00022000,0x00222200,0x02222220,0x01122110,0x00022000,0x00022000,0x00011000
+
+	.section .rodata
+	.align	2
+	.global icon_small_up_arrow_bn_gfxPal		@ 32 unsigned chars
+	.hidden icon_small_up_arrow_bn_gfxPal
+icon_small_up_arrow_bn_gfxPal:
+	.hword 0x7C1F,0x3680,0x1F62,0x0000,0x0000,0x0000,0x0000,0x0000
+	.hword 0x0000,0x0000,0x0000,0x0000,0x0000,0x0000,0x0000,0x0000
+
+@}}BLOCK(icon_small_up_arrow_bn_gfx)
