@@ -1,0 +1,84 @@
+grid_manager.o: \
+ C:/butano-master/games/algorithms-demo-minigame/src/grid_manager.cpp \
+ C:/butano-master/games/algorithms-demo-minigame/src/grid_manager.h \
+ C:/butano-master/butano/include/bn_vector.h \
+ C:/butano-master/butano/include/bn_assert.h \
+ C:/butano-master/butano/include/bn_config_assert.h \
+ C:/butano-master/butano/include/bn_version.h \
+ C:/butano-master/butano/include/bn_common.h \
+ C:/butano-master/butano/hw/include/bn_hw_common.h \
+ C:/butano-master/butano/include/bn_config_doxygen.h \
+ C:/butano-master/butano/include/bn_sstream.h \
+ C:/butano-master/butano/include/bn_fixed_fwd.h \
+ C:/butano-master/butano/include/bn_string_fwd.h \
+ C:/butano-master/butano/include/bn_istring_base.h \
+ C:/butano-master/butano/include/bn_algorithm.h \
+ C:/butano-master/butano/include/bn_functional.h \
+ C:/butano-master/butano/include/bn_alignment.h \
+ C:/butano-master/butano/include/bn_type_traits.h \
+ C:/butano-master/butano/include/bn_assert_callback_type.h \
+ C:/butano-master/butano/include/bn_utility.h \
+ C:/butano-master/butano/include/bn_iterator.h \
+ C:/butano-master/butano/include/bn_vector_fwd.h \
+ C:/butano-master/butano/include/bn_sprite_ptr.h \
+ C:/butano-master/butano/include/bn_optional.h \
+ C:/butano-master/butano/include/bn_memory_alias.h \
+ C:/butano-master/butano/include/bn_fixed_point.h \
+ C:/butano-master/butano/include/bn_fixed.h \
+ C:/butano-master/butano/include/bn_compare.h \
+ C:/butano-master/butano/include/bn_point.h \
+ C:/butano-master/butano/include/bn_fixed_point_fwd.h \
+ C:/butano-master/games/algorithms-demo-minigame/build/bn_sprite_items_obstacle_blacktile.h \
+ C:/butano-master/butano/include/bn_sprite_item.h \
+ C:/butano-master/butano/include/bn_sprite_shape_size.h \
+ C:/butano-master/butano/include/bn_bpp_mode.h \
+ C:/butano-master/butano/include/bn_sprite_tiles_item.h \
+ C:/butano-master/butano/include/bn_span.h \
+ C:/butano-master/butano/include/bn_array.h \
+ C:/butano-master/butano/include/bn_array_fwd.h \
+ C:/butano-master/butano/include/bn_span_fwd.h \
+ C:/butano-master/butano/include/bn_tile.h \
+ C:/butano-master/butano/include/bn_compression_type.h \
+ C:/butano-master/butano/include/bn_sprite_palette_item.h \
+ C:/butano-master/butano/include/bn_color.h
+C:/butano-master/games/algorithms-demo-minigame/src/grid_manager.h:
+C:/butano-master/butano/include/bn_vector.h:
+C:/butano-master/butano/include/bn_assert.h:
+C:/butano-master/butano/include/bn_config_assert.h:
+C:/butano-master/butano/include/bn_version.h:
+C:/butano-master/butano/include/bn_common.h:
+C:/butano-master/butano/hw/include/bn_hw_common.h:
+C:/butano-master/butano/include/bn_config_doxygen.h:
+C:/butano-master/butano/include/bn_sstream.h:
+C:/butano-master/butano/include/bn_fixed_fwd.h:
+C:/butano-master/butano/include/bn_string_fwd.h:
+C:/butano-master/butano/include/bn_istring_base.h:
+C:/butano-master/butano/include/bn_algorithm.h:
+C:/butano-master/butano/include/bn_functional.h:
+C:/butano-master/butano/include/bn_alignment.h:
+C:/butano-master/butano/include/bn_type_traits.h:
+C:/butano-master/butano/include/bn_assert_callback_type.h:
+C:/butano-master/butano/include/bn_utility.h:
+C:/butano-master/butano/include/bn_iterator.h:
+C:/butano-master/butano/include/bn_vector_fwd.h:
+C:/butano-master/butano/include/bn_sprite_ptr.h:
+C:/butano-master/butano/include/bn_optional.h:
+C:/butano-master/butano/include/bn_memory_alias.h:
+C:/butano-master/butano/include/bn_fixed_point.h:
+C:/butano-master/butano/include/bn_fixed.h:
+C:/butano-master/butano/include/bn_compare.h:
+C:/butano-master/butano/include/bn_point.h:
+C:/butano-master/butano/include/bn_fixed_point_fwd.h:
+C:/butano-master/games/algorithms-demo-minigame/build/bn_sprite_items_obstacle_blacktile.h:
+C:/butano-master/butano/include/bn_sprite_item.h:
+C:/butano-master/butano/include/bn_sprite_shape_size.h:
+C:/butano-master/butano/include/bn_bpp_mode.h:
+C:/butano-master/butano/include/bn_sprite_tiles_item.h:
+C:/butano-master/butano/include/bn_span.h:
+C:/butano-master/butano/include/bn_array.h:
+C:/butano-master/butano/include/bn_array_fwd.h:
+C:/butano-master/butano/include/bn_span_fwd.h:
+C:/butano-master/butano/include/bn_tile.h:
+C:/butano-master/butano/include/bn_compression_type.h:
+C:/butano-master/butano/include/bn_sprite_palette_item.h:
+C:/butano-master/butano/include/bn_color.h:

@@ -33,41 +33,18 @@ main.o: C:/butano-master/games/algorithms-demo-minigame/src/main.cpp \
  C:/butano-master/butano/include/bn_fixed_point.h \
  C:/butano-master/butano/include/bn_point.h \
  C:/butano-master/butano/include/bn_fixed_point_fwd.h \
- C:/butano-master/butano/include/bn_regular_bg_item.h \
- C:/butano-master/butano/include/bn_bg_palette_item.h \
- C:/butano-master/butano/include/bn_color.h \
- C:/butano-master/butano/include/bn_bpp_mode.h \
- C:/butano-master/butano/include/bn_compression_type.h \
- C:/butano-master/butano/include/bn_regular_bg_map_item.h \
- C:/butano-master/butano/include/bn_size.h \
- C:/butano-master/butano/include/bn_regular_bg_map_cell.h \
- C:/butano-master/butano/include/bn_regular_bg_tiles_item.h \
- C:/butano-master/butano/include/bn_tile.h \
  C:/butano-master/butano/include/bn_optional.h \
- C:/butano-master/butano/include/bn_vector.h \
- C:/butano-master/butano/include/bn_vector_fwd.h \
  C:/butano-master/butano/include/bn_random.h \
  C:/butano-master/butano/include/bn_math.h \
  C:/butano-master/butano/include/bn_sin_lut.h \
  C:/butano-master/butano/include/bn_reciprocal_lut.h \
  C:/butano-master/butano/include/bn_rule_of_three_approximation.h \
- C:/butano-master/butano/include/bn_sprite_ptr.h \
- C:/butano-master/butano/include/bn_sprite_text_generator.h \
- C:/butano-master/butano/include/bn_vector.h \
- C:/butano-master/butano/include/bn_camera_ptr.h \
- C:/butano-master/butano/include/bn_sprite_font.h \
- C:/butano-master/butano/include/bn_sprite_item.h \
- C:/butano-master/butano/include/bn_sprite_shape_size.h \
- C:/butano-master/butano/include/bn_sprite_tiles_item.h \
- C:/butano-master/butano/include/bn_sprite_palette_item.h \
- C:/butano-master/butano/include/bn_utf8_characters_map_ref.h \
- C:/butano-master/butano/include/bn_power_of_two.h \
- C:/butano-master/butano/include/bn_utf8_character.h \
- C:/butano-master/butano/include/bn_sprite_font.h \
  C:/butano-master/games/algorithms-demo-minigame/src/enemy.h \
+ C:/butano-master/butano/include/bn_sprite_ptr.h \
  C:/butano-master/butano/include/bn_point.h \
- C:/butano-master/butano/include/bn_deque.h \
- C:/butano-master/butano/include/bn_deque_fwd.h
+ C:/butano-master/butano/include/bn_vector.h \
+ C:/butano-master/butano/include/bn_vector_fwd.h \
+ C:/butano-master/games/algorithms-demo-minigame/src/grid_manager.h
 C:/butano-master/butano/include/bn_core.h:
 C:/butano-master/butano/include/bn_span.h:
 C:/butano-master/butano/include/bn_array.h:
@@ -102,38 +79,15 @@ C:/butano-master/butano/include/bn_regular_bg_ptr.h:
 C:/butano-master/butano/include/bn_fixed_point.h:
 C:/butano-master/butano/include/bn_point.h:
 C:/butano-master/butano/include/bn_fixed_point_fwd.h:
-C:/butano-master/butano/include/bn_regular_bg_item.h:
-C:/butano-master/butano/include/bn_bg_palette_item.h:
-C:/butano-master/butano/include/bn_color.h:
-C:/butano-master/butano/include/bn_bpp_mode.h:
-C:/butano-master/butano/include/bn_compression_type.h:
-C:/butano-master/butano/include/bn_regular_bg_map_item.h:
-C:/butano-master/butano/include/bn_size.h:
-C:/butano-master/butano/include/bn_regular_bg_map_cell.h:
-C:/butano-master/butano/include/bn_regular_bg_tiles_item.h:
-C:/butano-master/butano/include/bn_tile.h:
 C:/butano-master/butano/include/bn_optional.h:
-C:/butano-master/butano/include/bn_vector.h:
-C:/butano-master/butano/include/bn_vector_fwd.h:
 C:/butano-master/butano/include/bn_random.h:
 C:/butano-master/butano/include/bn_math.h:
 C:/butano-master/butano/include/bn_sin_lut.h:
 C:/butano-master/butano/include/bn_reciprocal_lut.h:
 C:/butano-master/butano/include/bn_rule_of_three_approximation.h:
-C:/butano-master/butano/include/bn_sprite_ptr.h:
-C:/butano-master/butano/include/bn_sprite_text_generator.h:
-C:/butano-master/butano/include/bn_vector.h:
-C:/butano-master/butano/include/bn_camera_ptr.h:
-C:/butano-master/butano/include/bn_sprite_font.h:
-C:/butano-master/butano/include/bn_sprite_item.h:
-C:/butano-master/butano/include/bn_sprite_shape_size.h:
-C:/butano-master/butano/include/bn_sprite_tiles_item.h:
-C:/butano-master/butano/include/bn_sprite_palette_item.h:
-C:/butano-master/butano/include/bn_utf8_characters_map_ref.h:
-C:/butano-master/butano/include/bn_power_of_two.h:
-C:/butano-master/butano/include/bn_utf8_character.h:
-C:/butano-master/butano/include/bn_sprite_font.h:
 C:/butano-master/games/algorithms-demo-minigame/src/enemy.h:
+C:/butano-master/butano/include/bn_sprite_ptr.h:
 C:/butano-master/butano/include/bn_point.h:
-C:/butano-master/butano/include/bn_deque.h:
-C:/butano-master/butano/include/bn_deque_fwd.h:
+C:/butano-master/butano/include/bn_vector.h:
+C:/butano-master/butano/include/bn_vector_fwd.h:
+C:/butano-master/games/algorithms-demo-minigame/src/grid_manager.h:

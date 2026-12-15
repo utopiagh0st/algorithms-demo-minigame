@@ -2,17 +2,14 @@
 #define GAME_H
 
 #include "bn_regular_bg_ptr.h"
-#include "bn_regular_bg_item.h"
 
 #include "bn_optional.h"
-#include "bn_vector.h"
 #include "bn_random.h"
 
-#include "bn_sprite_ptr.h"
-#include "bn_sprite_text_generator.h"
-#include "bn_sprite_font.h"
 #include "enemy.h"
 #include "bn_random.h"
+
+#include "grid_manager.h"
 
 class Game {
 public:
@@ -20,8 +17,13 @@ public:
     void update();
 private:
     bn::random _rnd;
+    bn::optional<bn::regular_bg_ptr> _bg_dawn;
     bn::optional<bn::regular_bg_ptr> _bg_board;
+    bn::optional<bn::sprite_ptr> _spr_moon;
     bn::optional<Enemy> _enemy;
+    
+    GridManager _grid_manager;
+
     int _frame;
 };
 

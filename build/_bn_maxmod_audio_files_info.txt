@@ -6,6 +6,8 @@ audio/btears.mod
 1797190837.8807201
 audio/change_selection.wav
 1797190837.8807201
+audio/d_b_undo.it
+1797298074.1142693
 audio/dark_experience.mod
 1797190837.882267
 audio/healdoo.wav
@@ -14,6 +16,8 @@ audio/honk.wav
 1797190837.884268
 audio/lamour_toujours_remix.xm
 1797190837.8856177
+audio/lavender.mod
+1797297048.1793435
 audio/monsterboostdoo.wav
 1797190837.8866186
 audio/mute.wav
@@ -22,5 +26,7 @@ audio/player_hurt.wav
 1797190837.940184
 audio/popkorn.mod
 1797190837.9411843
+audio/save_a_prayer.xm
+1797310912.7170084
 audio/select.wav
 1797190837.9421852

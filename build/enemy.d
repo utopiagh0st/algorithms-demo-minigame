@@ -29,9 +29,7 @@ enemy.o: C:/butano-master/games/algorithms-demo-minigame/src/enemy.cpp \
  C:/butano-master/butano/include/bn_vector.h \
  C:/butano-master/butano/include/bn_iterator.h \
  C:/butano-master/butano/include/bn_vector_fwd.h \
- C:/butano-master/butano/include/bn_deque.h \
- C:/butano-master/butano/include/bn_power_of_two.h \
- C:/butano-master/butano/include/bn_deque_fwd.h \
+ C:/butano-master/games/algorithms-demo-minigame/src/grid_manager.h \
  C:/butano-master/games/algorithms-demo-minigame/build/bn_sprite_items_enemy_skeleton.h \
  C:/butano-master/butano/include/bn_sprite_item.h \
  C:/butano-master/butano/include/bn_sprite_shape_size.h \
@@ -80,9 +78,7 @@ C:/butano-master/butano/include/bn_point.h:
 C:/butano-master/butano/include/bn_vector.h:
 C:/butano-master/butano/include/bn_iterator.h:
 C:/butano-master/butano/include/bn_vector_fwd.h:
-C:/butano-master/butano/include/bn_deque.h:
-C:/butano-master/butano/include/bn_power_of_two.h:
-C:/butano-master/butano/include/bn_deque_fwd.h:
+C:/butano-master/games/algorithms-demo-minigame/src/grid_manager.h:
 C:/butano-master/games/algorithms-demo-minigame/build/bn_sprite_items_enemy_skeleton.h:
 C:/butano-master/butano/include/bn_sprite_item.h:
 C:/butano-master/butano/include/bn_sprite_shape_size.h:
