@@ -40,7 +40,8 @@ grid_manager.o: \
  C:/butano-master/butano/include/bn_tile.h \
  C:/butano-master/butano/include/bn_compression_type.h \
  C:/butano-master/butano/include/bn_sprite_palette_item.h \
- C:/butano-master/butano/include/bn_color.h
+ C:/butano-master/butano/include/bn_color.h \
+ C:/butano-master/games/algorithms-demo-minigame/build/bn_sprite_items_obstacle_spikes.h
 C:/butano-master/games/algorithms-demo-minigame/src/grid_manager.h:
 C:/butano-master/butano/include/bn_vector.h:
 C:/butano-master/butano/include/bn_assert.h:
@@ -82,3 +83,4 @@ C:/butano-master/butano/include/bn_tile.h:
 C:/butano-master/butano/include/bn_compression_type.h:
 C:/butano-master/butano/include/bn_sprite_palette_item.h:
 C:/butano-master/butano/include/bn_color.h:
+C:/butano-master/games/algorithms-demo-minigame/build/bn_sprite_items_obstacle_spikes.h:

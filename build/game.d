@@ -39,9 +39,7 @@ game.o: C:/butano-master/games/algorithms-demo-minigame/src/game.cpp \
  C:/butano-master/butano/include/bn_vector.h \
  C:/butano-master/butano/include/bn_vector_fwd.h \
  C:/butano-master/games/algorithms-demo-minigame/src/grid_manager.h \
- C:/butano-master/butano/include/bn_music.h \
- C:/butano-master/games/algorithms-demo-minigame/build/bn_music_items.h \
- C:/butano-master/butano/include/bn_music_item.h \
+ C:/butano-master/games/algorithms-demo-minigame/src/map.h \
  C:/butano-master/butano/include/bn_sprite_text_generator.h \
  C:/butano-master/butano/include/bn_vector.h \
  C:/butano-master/butano/include/bn_camera_ptr.h \
@@ -60,8 +58,9 @@ game.o: C:/butano-master/games/algorithms-demo-minigame/src/game.cpp \
  C:/butano-master/butano/include/bn_power_of_two.h \
  C:/butano-master/butano/include/bn_utf8_character.h \
  C:/butano-master/butano/include/bn_string_view.h \
- C:/butano-master/games/algorithms-demo-minigame/build/bn_sprite_items_moon.h \
- C:/butano-master/butano/include/bn_sprite_item.h \
+ C:/butano-master/butano/include/bn_music.h \
+ C:/butano-master/games/algorithms-demo-minigame/build/bn_music_items.h \
+ C:/butano-master/butano/include/bn_music_item.h \
  C:/butano-master/games/algorithms-demo-minigame/build/bn_regular_bg_items_bg_board.h \
  C:/butano-master/butano/include/bn_regular_bg_item.h \
  C:/butano-master/butano/include/bn_bg_palette_item.h \
@@ -69,7 +68,11 @@ game.o: C:/butano-master/games/algorithms-demo-minigame/src/game.cpp \
  C:/butano-master/butano/include/bn_size.h \
  C:/butano-master/butano/include/bn_regular_bg_map_cell.h \
  C:/butano-master/butano/include/bn_regular_bg_tiles_item.h \
- C:/butano-master/games/algorithms-demo-minigame/build/bn_regular_bg_items_bg_dawn.h
+ C:/butano-master/games/algorithms-demo-minigame/build/bn_regular_bg_items_bg_dawn.h \
+ C:/butano-master/butano/include/bn_keypad.h \
+ C:/butano-master/games/algorithms-demo-minigame/build/bn_sprite_items_moon.h \
+ C:/butano-master/butano/include/bn_sprite_item.h \
+ C:/butano-master/games/algorithms-demo-minigame/build/bn_sprite_items_common_fixed_8x8_font.h
 C:/butano-master/games/algorithms-demo-minigame/src/game.h:
 C:/butano-master/butano/include/bn_regular_bg_ptr.h:
 C:/butano-master/butano/include/bn_optional.h:
@@ -110,9 +113,7 @@ C:/butano-master/butano/include/bn_point.h:
 C:/butano-master/butano/include/bn_vector.h:
 C:/butano-master/butano/include/bn_vector_fwd.h:
 C:/butano-master/games/algorithms-demo-minigame/src/grid_manager.h:
-C:/butano-master/butano/include/bn_music.h:
-C:/butano-master/games/algorithms-demo-minigame/build/bn_music_items.h:
-C:/butano-master/butano/include/bn_music_item.h:
+C:/butano-master/games/algorithms-demo-minigame/src/map.h:
 C:/butano-master/butano/include/bn_sprite_text_generator.h:
 C:/butano-master/butano/include/bn_vector.h:
 C:/butano-master/butano/include/bn_camera_ptr.h:
@@ -131,8 +132,9 @@ C:/butano-master/butano/include/bn_utf8_characters_map_ref.h:
 C:/butano-master/butano/include/bn_power_of_two.h:
 C:/butano-master/butano/include/bn_utf8_character.h:
 C:/butano-master/butano/include/bn_string_view.h:
-C:/butano-master/games/algorithms-demo-minigame/build/bn_sprite_items_moon.h:
-C:/butano-master/butano/include/bn_sprite_item.h:
+C:/butano-master/butano/include/bn_music.h:
+C:/butano-master/games/algorithms-demo-minigame/build/bn_music_items.h:
+C:/butano-master/butano/include/bn_music_item.h:
 C:/butano-master/games/algorithms-demo-minigame/build/bn_regular_bg_items_bg_board.h:
 C:/butano-master/butano/include/bn_regular_bg_item.h:
 C:/butano-master/butano/include/bn_bg_palette_item.h:
@@ -141,3 +143,7 @@ C:/butano-master/butano/include/bn_size.h:
 C:/butano-master/butano/include/bn_regular_bg_map_cell.h:
 C:/butano-master/butano/include/bn_regular_bg_tiles_item.h:
 C:/butano-master/games/algorithms-demo-minigame/build/bn_regular_bg_items_bg_dawn.h:
+C:/butano-master/butano/include/bn_keypad.h:
+C:/butano-master/games/algorithms-demo-minigame/build/bn_sprite_items_moon.h:
+C:/butano-master/butano/include/bn_sprite_item.h:
+C:/butano-master/games/algorithms-demo-minigame/build/bn_sprite_items_common_fixed_8x8_font.h:

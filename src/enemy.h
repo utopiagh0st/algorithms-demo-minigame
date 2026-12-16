@@ -7,6 +7,8 @@
 #include "bn_vector.h"
 #include "grid_manager.h"
 
+constexpr int MAX_ENEMIES = 12;
+
 class Enemy {
 public:
     Enemy(int grid_position_x, int grid_position_y, GridManager* grid_manager);
@@ -27,6 +29,7 @@ public:
 private:
     bool _doing_action;
     bool _moving;
+    bool _following_path;
 
     bn::point _grid_target_position;
     void update_move_to();

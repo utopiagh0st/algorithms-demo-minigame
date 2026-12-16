@@ -15,7 +15,7 @@ _grid_position(grid_position_x, grid_position_y)
     _doing_action = false;
     _moving = false;
     _sprite.emplace(
-        bn::sprite_items::enemy_skeleton.create_sprite(
+        bn::sprite_items::enemy_skeleton.create_sprite( 
             get_position_from_grid(_grid_position)
         )
     );

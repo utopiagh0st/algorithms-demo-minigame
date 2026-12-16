@@ -6,9 +6,11 @@
 
 constexpr int GRID_WIDTH = 15;
 constexpr int GRID_HEIGHT = 8;
+constexpr int MAX_OBSTACLES = 64;
 
 enum class OBSTACLES {
-    NONE
+    NONE = 0,
+    
 };
 
 class GridManager {
@@ -17,10 +19,11 @@ public:
 
     int get_obstacle_grid_value(int x, int y);
     void set_obstacle_grid(int grid[GRID_HEIGHT][GRID_WIDTH]);
+    void make_obstacle_grid(bn::point obstacles[MAX_OBSTACLES], int size);
     void draw_obstacles();
 private:
     int obstacle_grid[GRID_HEIGHT][GRID_WIDTH];
-    bn::vector<bn::sprite_ptr, 64> _obstacle_sprites;
+    bn::vector<bn::sprite_ptr, MAX_OBSTACLES> _obstacle_sprites;
 };
 
 #endif

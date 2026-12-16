@@ -44,7 +44,23 @@ main.o: C:/butano-master/games/algorithms-demo-minigame/src/main.cpp \
  C:/butano-master/butano/include/bn_point.h \
  C:/butano-master/butano/include/bn_vector.h \
  C:/butano-master/butano/include/bn_vector_fwd.h \
- C:/butano-master/games/algorithms-demo-minigame/src/grid_manager.h
+ C:/butano-master/games/algorithms-demo-minigame/src/grid_manager.h \
+ C:/butano-master/games/algorithms-demo-minigame/src/map.h \
+ C:/butano-master/butano/include/bn_sprite_text_generator.h \
+ C:/butano-master/butano/include/bn_vector.h \
+ C:/butano-master/butano/include/bn_camera_ptr.h \
+ C:/butano-master/butano/include/bn_sprite_font.h \
+ C:/butano-master/butano/include/bn_sprite_item.h \
+ C:/butano-master/butano/include/bn_sprite_shape_size.h \
+ C:/butano-master/butano/include/bn_bpp_mode.h \
+ C:/butano-master/butano/include/bn_sprite_tiles_item.h \
+ C:/butano-master/butano/include/bn_tile.h \
+ C:/butano-master/butano/include/bn_compression_type.h \
+ C:/butano-master/butano/include/bn_sprite_palette_item.h \
+ C:/butano-master/butano/include/bn_color.h \
+ C:/butano-master/butano/include/bn_utf8_characters_map_ref.h \
+ C:/butano-master/butano/include/bn_power_of_two.h \
+ C:/butano-master/butano/include/bn_utf8_character.h
 C:/butano-master/butano/include/bn_core.h:
 C:/butano-master/butano/include/bn_span.h:
 C:/butano-master/butano/include/bn_array.h:
@@ -91,3 +107,19 @@ C:/butano-master/butano/include/bn_point.h:
 C:/butano-master/butano/include/bn_vector.h:
 C:/butano-master/butano/include/bn_vector_fwd.h:
 C:/butano-master/games/algorithms-demo-minigame/src/grid_manager.h:
+C:/butano-master/games/algorithms-demo-minigame/src/map.h:
+C:/butano-master/butano/include/bn_sprite_text_generator.h:
+C:/butano-master/butano/include/bn_vector.h:
+C:/butano-master/butano/include/bn_camera_ptr.h:
+C:/butano-master/butano/include/bn_sprite_font.h:
+C:/butano-master/butano/include/bn_sprite_item.h:
+C:/butano-master/butano/include/bn_sprite_shape_size.h:
+C:/butano-master/butano/include/bn_bpp_mode.h:
+C:/butano-master/butano/include/bn_sprite_tiles_item.h:
+C:/butano-master/butano/include/bn_tile.h:
+C:/butano-master/butano/include/bn_compression_type.h:
+C:/butano-master/butano/include/bn_sprite_palette_item.h:
+C:/butano-master/butano/include/bn_color.h:
+C:/butano-master/butano/include/bn_utf8_characters_map_ref.h:
+C:/butano-master/butano/include/bn_power_of_two.h:
+C:/butano-master/butano/include/bn_utf8_character.h:
