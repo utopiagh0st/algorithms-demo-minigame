@@ -1,6 +1,8 @@
 #include "grid_manager.h"
 #include "bn_sprite_items_obstacle_blacktile.h"
 #include "bn_sprite_items_obstacle_spikes.h"
+#include "bn_vector.h"
+
 
 GridManager::GridManager() {
     for(int y = 0; y < GRID_HEIGHT; y++) {
@@ -10,7 +12,7 @@ GridManager::GridManager() {
     }
 }
 
-void GridManager::set_obstacle_grid(int grid[GRID_HEIGHT][GRID_WIDTH]) {
+void GridManager::set_obstacle_grid(const int grid[GRID_HEIGHT][GRID_WIDTH]) {
     for(int y = 0; y < GRID_HEIGHT; y++) {
         for(int x = 0; x < GRID_WIDTH; x++) {
             obstacle_grid[y][x] = grid[y][x];
@@ -26,6 +28,7 @@ int GridManager::get_obstacle_grid_value(int x, int y) {
 }
 
 void GridManager::draw_obstacles() {
+    _obstacle_sprites.clear();
     for(int x = 0; x < GRID_WIDTH; x++) {
         for(int y = 0; y < GRID_HEIGHT; y++) {
             if(obstacle_grid[y][x] > 0) {
@@ -51,3 +54,13 @@ void GridManager::draw_obstacles() {
         }
     }
 }
+
+void GridManager::clear_obstacles() {
+    _obstacle_sprites.clear();
+    for(int y = 0; y < GRID_HEIGHT; y++) {
+        for(int x = 0; x < GRID_WIDTH; x++) {
+            obstacle_grid[y][x] = 0;
+        }
+    }
+}
+

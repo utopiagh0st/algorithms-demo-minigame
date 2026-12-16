@@ -38,7 +38,11 @@ map.o: C:/butano-master/games/algorithms-demo-minigame/src/map.cpp \
  C:/butano-master/games/algorithms-demo-minigame/src/enemy.h \
  C:/butano-master/butano/include/bn_optional.h \
  C:/butano-master/butano/include/bn_point.h \
- C:/butano-master/games/algorithms-demo-minigame/build/bn_sprite_items_icon_small_room.h \
+ C:/butano-master/games/algorithms-demo-minigame/src/player.h \
+ C:/butano-master/butano/include/bn_sprite_text_generator.h \
+ C:/butano-master/butano/include/bn_vector.h \
+ C:/butano-master/butano/include/bn_camera_ptr.h \
+ C:/butano-master/butano/include/bn_sprite_font.h \
  C:/butano-master/butano/include/bn_sprite_item.h \
  C:/butano-master/butano/include/bn_sprite_shape_size.h \
  C:/butano-master/butano/include/bn_bpp_mode.h \
@@ -49,12 +53,20 @@ map.o: C:/butano-master/games/algorithms-demo-minigame/src/map.cpp \
  C:/butano-master/butano/include/bn_compression_type.h \
  C:/butano-master/butano/include/bn_sprite_palette_item.h \
  C:/butano-master/butano/include/bn_color.h \
- C:/butano-master/games/algorithms-demo-minigame/build/bn_sprite_items_icon_small_current_room.h \
+ C:/butano-master/butano/include/bn_utf8_characters_map_ref.h \
+ C:/butano-master/butano/include/bn_power_of_two.h \
+ C:/butano-master/butano/include/bn_utf8_character.h \
+ C:/butano-master/butano/include/bn_string_view.h \
+ C:/butano-master/games/algorithms-demo-minigame/src/chamber_lookup_table.h \
  C:/butano-master/butano/include/bn_array.h \
+ C:/butano-master/games/algorithms-demo-minigame/build/bn_sprite_items_icon_small_room.h \
+ C:/butano-master/butano/include/bn_sprite_item.h \
+ C:/butano-master/games/algorithms-demo-minigame/build/bn_sprite_items_icon_small_current_room.h \
  C:/butano-master/butano/include/bn_sound.h \
  C:/butano-master/butano/include/bn_sound_handle.h \
  C:/butano-master/games/algorithms-demo-minigame/build/bn_sound_items.h \
- C:/butano-master/butano/include/bn_sound_item.h
+ C:/butano-master/butano/include/bn_sound_item.h \
+ C:/butano-master/butano/include/bn_keypad.h
 C:/butano-master/games/algorithms-demo-minigame/src/map.h:
 C:/butano-master/butano/include/bn_random.h:
 C:/butano-master/butano/include/bn_math.h:
@@ -94,7 +106,11 @@ C:/butano-master/butano/include/bn_fixed_point_fwd.h:
 C:/butano-master/games/algorithms-demo-minigame/src/enemy.h:
 C:/butano-master/butano/include/bn_optional.h:
 C:/butano-master/butano/include/bn_point.h:
-C:/butano-master/games/algorithms-demo-minigame/build/bn_sprite_items_icon_small_room.h:
+C:/butano-master/games/algorithms-demo-minigame/src/player.h:
+C:/butano-master/butano/include/bn_sprite_text_generator.h:
+C:/butano-master/butano/include/bn_vector.h:
+C:/butano-master/butano/include/bn_camera_ptr.h:
+C:/butano-master/butano/include/bn_sprite_font.h:
 C:/butano-master/butano/include/bn_sprite_item.h:
 C:/butano-master/butano/include/bn_sprite_shape_size.h:
 C:/butano-master/butano/include/bn_bpp_mode.h:
@@ -105,9 +121,17 @@ C:/butano-master/butano/include/bn_tile.h:
 C:/butano-master/butano/include/bn_compression_type.h:
 C:/butano-master/butano/include/bn_sprite_palette_item.h:
 C:/butano-master/butano/include/bn_color.h:
-C:/butano-master/games/algorithms-demo-minigame/build/bn_sprite_items_icon_small_current_room.h:
+C:/butano-master/butano/include/bn_utf8_characters_map_ref.h:
+C:/butano-master/butano/include/bn_power_of_two.h:
+C:/butano-master/butano/include/bn_utf8_character.h:
+C:/butano-master/butano/include/bn_string_view.h:
+C:/butano-master/games/algorithms-demo-minigame/src/chamber_lookup_table.h:
 C:/butano-master/butano/include/bn_array.h:
+C:/butano-master/games/algorithms-demo-minigame/build/bn_sprite_items_icon_small_room.h:
+C:/butano-master/butano/include/bn_sprite_item.h:
+C:/butano-master/games/algorithms-demo-minigame/build/bn_sprite_items_icon_small_current_room.h:
 C:/butano-master/butano/include/bn_sound.h:
 C:/butano-master/butano/include/bn_sound_handle.h:
 C:/butano-master/games/algorithms-demo-minigame/build/bn_sound_items.h:
 C:/butano-master/butano/include/bn_sound_item.h:
+C:/butano-master/butano/include/bn_keypad.h:

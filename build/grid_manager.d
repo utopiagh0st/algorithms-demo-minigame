@@ -28,6 +28,9 @@ grid_manager.o: \
  C:/butano-master/butano/include/bn_compare.h \
  C:/butano-master/butano/include/bn_point.h \
  C:/butano-master/butano/include/bn_fixed_point_fwd.h \
+ C:/butano-master/games/algorithms-demo-minigame/src/enemy.h \
+ C:/butano-master/butano/include/bn_optional.h \
+ C:/butano-master/butano/include/bn_point.h \
  C:/butano-master/games/algorithms-demo-minigame/build/bn_sprite_items_obstacle_blacktile.h \
  C:/butano-master/butano/include/bn_sprite_item.h \
  C:/butano-master/butano/include/bn_sprite_shape_size.h \
@@ -70,6 +73,9 @@ C:/butano-master/butano/include/bn_fixed.h:
 C:/butano-master/butano/include/bn_compare.h:
 C:/butano-master/butano/include/bn_point.h:
 C:/butano-master/butano/include/bn_fixed_point_fwd.h:
+C:/butano-master/games/algorithms-demo-minigame/src/enemy.h:
+C:/butano-master/butano/include/bn_optional.h:
+C:/butano-master/butano/include/bn_point.h:
 C:/butano-master/games/algorithms-demo-minigame/build/bn_sprite_items_obstacle_blacktile.h:
 C:/butano-master/butano/include/bn_sprite_item.h:
 C:/butano-master/butano/include/bn_sprite_shape_size.h:

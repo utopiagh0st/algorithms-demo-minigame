@@ -15,8 +15,9 @@
 
 enum class GAMESTATE {
     MENU,
+    BINARY_SEARCH,
     MAP_CREATION,
-    CHAMBER
+    CHAMBERS
 };
 
 class Game {
@@ -29,7 +30,9 @@ private:
 
     bn::sprite_font _spr_font;
     bn::sprite_text_generator _text_generator;
-    bn::vector<bn::sprite_ptr, 32> _text_sprites;
+    bn::vector<bn::sprite_ptr, 128> _text_sprites;
+    bn::vector<bn::sprite_ptr, 2> _text_num_sprites;
+    bn::vector<bn::sprite_ptr, 15> _search_skeletons;
 
     bn::optional<bn::regular_bg_ptr> _bg_dawn;
     bn::optional<bn::regular_bg_ptr> _bg_board;
@@ -41,9 +44,22 @@ private:
     bn::optional<Map> _map;
 
     int _frame;
+    int _search_target_index = 14;
+    int _search_low = 0;
+    int _search_high = 14;
+    int _search_previous_low = 0;
+    int _search_previous_high = 14;
+    bool _search_finished = false;
+    bool _search_found = false;
+    int _search_mid = -1;
 
     void update_map_creation();
     void update_menu();
+    void update_binary_search();
+    void draw_binary_search();
+    void begin_binary_search();
+    void draw_chamber_demo_labels();
+    void update_chambers();
 };
 
 #endif
