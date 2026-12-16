@@ -4,11 +4,14 @@
 #include "bn_random.h"
 #include "grid_manager.h"
 #include "enemy.h"
+#include "player.h"
 #include "bn_vector.h"
 #include "bn_point.h"
+#include "bn_sprite_text_generator.h"
+#include "chamber_lookup_table.h"
 
 constexpr int MAP_HEIGHT = 8;
-constexpr int MAP_WIDTH = 16;
+constexpr int MAP_WIDTH = 12;
 constexpr int MAX_ROOMS = MAP_WIDTH * MAP_HEIGHT;
 
 class UnionFind {
@@ -52,24 +55,26 @@ public:
     }
 };
 
-struct ChamberData {    //datos de habitaciones guardadas en memoria para su generación
-    int obstacles_grid[GRID_HEIGHT][GRID_WIDTH];
-    bn::point enemy_positions[MAX_ENEMIES];
-    int enemies_size;
-};
-
 class Map {
 public:
-    Map(bn::random* rnd);
+    Map(bn::random* rnd, GridManager* grid_manager);
     void fill_map_start();
     void draw_zone(int zone);
+    void hide_map() {_spr_chambers.clear();};
 
     int is_filling_map() {return _filling_map;};
     int get_num_zones() {return _num_zones;};
     int get_selected_zone() {return _selected_zone;};
 
+    void start_current_zone();
+    void load_random_room();
+    void hide_current_room();
+
     void update();
 private:
+    bn::sprite_text_generator* _text_generator;
+    bn::vector<bn::sprite_ptr, 32>* _text_sprites;
+
     bool _filling_map;
     int _num_chambers, _generated_chambers;
     int _map_grid[MAP_HEIGHT][MAP_WIDTH];
@@ -87,13 +92,24 @@ private:
 
     //visualización de mapa
     int _selected_zone;
+
+    //recorriendo el mapa en el juego
+    bn::point _current_chamber_index;
+    int _current_lookup_id = -1;
+    int _zone_room_count[MAX_ROOMS/2];
+    int _zone_cleared_count[MAX_ROOMS/2];
+    bool _cleared_chambers_record[MAP_HEIGHT][MAP_WIDTH];
+    void spawn_enemies(const bn::point positions[MAX_ENEMIES], int num_enemies);
+    void load_chamber(int lookup_id);
+
+    bn::optional<Player> _player;
+    bn::vector<Enemy, MAX_ENEMIES> _enemies;
+
     
-    
+    GridManager* _grid_manager;
     int _frame;
     bn::random* _rnd;
 };
 
-constexpr int CHAMBER_LOOKUP_SIZE = 16;
-extern const bn::array<ChamberData, CHAMBER_LOOKUP_SIZE> CHAMBER_LOOKUP_TABLE;
 
 #endif

@@ -5,13 +5,14 @@
 #include "bn_optional.h"
 #include "bn_point.h"
 #include "bn_vector.h"
-#include "grid_manager.h"
+
+class GridManager;
 
 constexpr int MAX_ENEMIES = 12;
 
 class Enemy {
 public:
-    Enemy(int grid_position_x, int grid_position_y, GridManager* grid_manager);
+    Enemy(bn::point grid_position, GridManager* grid_manager);
 
     bn::fixed_point get_position_from_grid(bn::point grid_position);
     bool is_moving() { return _moving; }

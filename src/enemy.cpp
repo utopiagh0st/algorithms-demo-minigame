@@ -5,12 +5,13 @@
 #include "bn_math.h"
 #include <cstring>
 #include <climits>
+#include "grid_manager.h"
 
 using namespace std;
 
-Enemy::Enemy(int grid_position_x, int grid_position_y, GridManager* grid_manager):
+Enemy::Enemy(bn::point grid_position, GridManager* grid_manager):
 _grid_manager(grid_manager), 
-_grid_position(grid_position_x, grid_position_y)
+_grid_position(grid_position)
 {   
     _doing_action = false;
     _moving = false;

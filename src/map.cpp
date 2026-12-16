@@ -7,10 +7,13 @@
 #include "bn_random.h"
 #include "bn_sound.h"
 #include "bn_sound_items.h"
+#include "bn_keypad.h"
+#include "enemy.h"
 
 using namespace bn;
 
-Map::Map(bn::random* rnd):
+Map::Map(bn::random* rnd, GridManager* grid_manager):
+    _grid_manager(grid_manager),
     _rnd(rnd)
 {   
     _frame = 0;
@@ -20,14 +23,14 @@ Map::Map(bn::random* rnd):
 
 void Map::fill_map_start() {
     _chamber_candidates.clear();
+    _spr_chambers.clear();
+    _selected_zone = 0;
+    _num_zones = 0;
     for(int y = 0; y < MAP_HEIGHT; y++) {
         for(int x = 0; x < MAP_WIDTH; x++) {
             _map_grid[y][x] = -1; //sin habitaciones
-        }
-    }
-    for(int x = 0; x < MAP_WIDTH; x++) {
-        for(int y = 0; y < MAP_HEIGHT; y++) {
-            _chamber_candidates.push_back(bn::point(x,y));
+            _cleared_chambers_record[y][x] = false; //ninguna esta completa
+            _chamber_candidates.push_back(bn::point(x,y)); 
         }
     }
     
@@ -113,6 +116,11 @@ void Map::detect_zones() {
 
     _num_zones = 0;
 
+    for(int i = 0; i < MAX_ROOMS/2; i++) {
+        _zone_room_count[i] = 0;
+        _zone_cleared_count[i] = 0;
+    }
+
     for(int y = 0; y < MAP_HEIGHT; y++) {
         for(int x = 0; x < MAP_WIDTH; x++) {
             if(_map_grid[y][x] == -1) {
@@ -128,7 +136,63 @@ void Map::detect_zones() {
             }
 
             _zone_grid[y][x] = root_to_zone[root];
+            _zone_room_count[_zone_grid[y][x]]++; //contando las habitaciones por zona
         }
+    }
+}
+
+void Map::start_current_zone() {
+    bn::vector<bn::point, MAX_ROOMS> candidates;
+
+    for(int y = 0; y < MAP_HEIGHT; y++) {
+        for(int x = 0; x < MAP_WIDTH; x++) {
+            if(_zone_grid[y][x] == _selected_zone) {
+                candidates.push_back(bn::point(x, y));
+            }
+        }
+    }
+
+    int selected = _rnd->get_unbiased_int(candidates.size());
+
+    _current_chamber_index = candidates[selected];
+    int lookup_id = _map_grid[_current_chamber_index.y()][_current_chamber_index.x()];
+    load_chamber(lookup_id);
+}
+
+void Map::load_chamber(int lookup_id) {
+    _current_lookup_id = lookup_id;
+    _enemies.clear();
+    _grid_manager->set_obstacle_grid(CHAMBER_LOOKUP_TABLE[lookup_id].obstacles_grid);
+    _grid_manager->draw_obstacles();
+    spawn_enemies(CHAMBER_LOOKUP_TABLE[lookup_id].enemy_positions, CHAMBER_LOOKUP_TABLE[lookup_id].enemies_size);
+    if(!_player) {
+        _player.emplace(bn::point(7,7),_grid_manager);
+    } else {
+        _player->reset_for_new_room();
+    }
+}
+
+void Map::load_random_room() {
+    if(CHAMBER_LOOKUP_SIZE <= 1) {
+        return;
+    }
+
+    int lookup_id = _rnd->get_unbiased_int(CHAMBER_LOOKUP_SIZE);
+    while(lookup_id == _current_lookup_id) {
+        lookup_id = _rnd->get_unbiased_int(CHAMBER_LOOKUP_SIZE);
+    }
+    load_chamber(lookup_id);
+}
+
+void Map::hide_current_room() {
+    _enemies.clear();
+    _player.reset();
+    _grid_manager->clear_obstacles();
+}
+
+void Map::spawn_enemies(const bn::point positions[MAX_ENEMIES], int num_enemies) {
+    for(int i = 0; i < num_enemies; i++) {
+        _enemies.push_back(Enemy(positions[i],_grid_manager));
     }
 }
 
@@ -137,41 +201,11 @@ void Map::update() {
     if(_filling_map && _frame % 3 == 0) {
         fill_map();
     }
-}
-
-//datos en memoria:
-
-const bn::array<ChamberData, CHAMBER_LOOKUP_SIZE> CHAMBER_LOOKUP_TABLE = {{
-    { //id 0
-        {
-            {0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0},
-            {1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 1, 1, 0},
-            {0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0},
-            {0, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 0, 1, 0},
-            {0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0},
-            {1, 1, 1, 1, 1, 1, 0, 1, 0, 1, 0, 1, 1, 1, 0},
-            {0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0},
-            {0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 0}
-        },
-        {
-            point(0,0)
-        },
-        1
-    },
-    { //id 1
-        {
-            {0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0},
-            {1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 1, 1, 0},
-            {0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0},
-            {0, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 0, 1, 0},
-            {0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0},
-            {1, 1, 1, 1, 1, 1, 0, 1, 0, 1, 0, 1, 1, 1, 0},
-            {0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0},
-            {0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 0}
-        },
-        {
-            point(0,0)
-        },
-        1
+    if(_player) {
+        if(bn::keypad::b_pressed()) {
+            load_random_room();
+            return;
+        }
+        _player->update();
     }
-}};
+}

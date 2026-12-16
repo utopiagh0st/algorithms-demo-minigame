@@ -29,7 +29,6 @@ enemy.o: C:/butano-master/games/algorithms-demo-minigame/src/enemy.cpp \
  C:/butano-master/butano/include/bn_vector.h \
  C:/butano-master/butano/include/bn_iterator.h \
  C:/butano-master/butano/include/bn_vector_fwd.h \
- C:/butano-master/games/algorithms-demo-minigame/src/grid_manager.h \
  C:/butano-master/games/algorithms-demo-minigame/build/bn_sprite_items_enemy_skeleton.h \
  C:/butano-master/butano/include/bn_sprite_item.h \
  C:/butano-master/butano/include/bn_sprite_shape_size.h \
@@ -47,7 +46,8 @@ enemy.o: C:/butano-master/games/algorithms-demo-minigame/src/enemy.cpp \
  C:/butano-master/butano/include/bn_math.h \
  C:/butano-master/butano/include/bn_sin_lut.h \
  C:/butano-master/butano/include/bn_reciprocal_lut.h \
- C:/butano-master/butano/include/bn_rule_of_three_approximation.h
+ C:/butano-master/butano/include/bn_rule_of_three_approximation.h \
+ C:/butano-master/games/algorithms-demo-minigame/src/grid_manager.h
 C:/butano-master/games/algorithms-demo-minigame/src/enemy.h:
 C:/butano-master/butano/include/bn_sprite_ptr.h:
 C:/butano-master/butano/include/bn_optional.h:
@@ -78,7 +78,6 @@ C:/butano-master/butano/include/bn_point.h:
 C:/butano-master/butano/include/bn_vector.h:
 C:/butano-master/butano/include/bn_iterator.h:
 C:/butano-master/butano/include/bn_vector_fwd.h:
-C:/butano-master/games/algorithms-demo-minigame/src/grid_manager.h:
 C:/butano-master/games/algorithms-demo-minigame/build/bn_sprite_items_enemy_skeleton.h:
 C:/butano-master/butano/include/bn_sprite_item.h:
 C:/butano-master/butano/include/bn_sprite_shape_size.h:
@@ -97,3 +96,4 @@ C:/butano-master/butano/include/bn_math.h:
 C:/butano-master/butano/include/bn_sin_lut.h:
 C:/butano-master/butano/include/bn_reciprocal_lut.h:
 C:/butano-master/butano/include/bn_rule_of_three_approximation.h:
+C:/butano-master/games/algorithms-demo-minigame/src/grid_manager.h:
