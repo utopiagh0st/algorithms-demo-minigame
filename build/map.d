@@ -49,6 +49,7 @@ map.o: C:/butano-master/games/algorithms-demo-minigame/src/map.cpp \
  C:/butano-master/butano/include/bn_compression_type.h \
  C:/butano-master/butano/include/bn_sprite_palette_item.h \
  C:/butano-master/butano/include/bn_color.h \
+ C:/butano-master/games/algorithms-demo-minigame/build/bn_sprite_items_icon_small_current_room.h \
  C:/butano-master/butano/include/bn_array.h \
  C:/butano-master/butano/include/bn_sound.h \
  C:/butano-master/butano/include/bn_sound_handle.h \
@@ -104,6 +105,7 @@ C:/butano-master/butano/include/bn_tile.h:
 C:/butano-master/butano/include/bn_compression_type.h:
 C:/butano-master/butano/include/bn_sprite_palette_item.h:
 C:/butano-master/butano/include/bn_color.h:
+C:/butano-master/games/algorithms-demo-minigame/build/bn_sprite_items_icon_small_current_room.h:
 C:/butano-master/butano/include/bn_array.h:
 C:/butano-master/butano/include/bn_sound.h:
 C:/butano-master/butano/include/bn_sound_handle.h:

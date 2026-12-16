@@ -37,10 +37,11 @@ void Game::update_menu() {
         _map.emplace(&_rnd);
         _map->fill_map_start();
         _text_sprites.clear();
-        _text_generator.generate_top_left(20,10,"GENERACION DE UN MAPA",_text_sprites);
-        _text_generator.generate_top_left(20,20,"Union Find",_text_sprites);
+        _text_generator.generate_top_left(5,10,"DETECCION DE ZONAS DE UN MAPA",_text_sprites);
+        _text_generator.generate_top_left(5,20,"Union Find",_text_sprites);
         _gamestate = GAMESTATE::MAP_CREATION;
     }
+    /*
     else if(bn::keypad::select_pressed()) {
         _bg_dawn.emplace(bn::regular_bg_items::bg_dawn.create_bg(0,-72));
         _bg_dawn->set_priority(3);
@@ -67,10 +68,24 @@ void Game::update_menu() {
         _enemy->set_path(path);
         _gamestate = GAMESTATE::CHAMBER;
     }
+    */
 }
 
 void Game::update_map_creation() {
     _map->update();
+    if(bn::keypad::right_pressed() && !_map->is_filling_map()) {
+        if(_map->get_selected_zone() == _map->get_num_zones()-1) {
+            _map->draw_zone(0);
+        } else {
+            _map->draw_zone(_map->get_selected_zone()+1);
+        }
+    } else if(bn::keypad::left_pressed() && !_map->is_filling_map()) {
+        if(_map->get_selected_zone() == 0) {
+            _map->draw_zone(_map->get_num_zones()-1);
+        } else {
+            _map->draw_zone(_map->get_selected_zone()-1);
+        }
+    } 
 }
 
 void Game::update() {
